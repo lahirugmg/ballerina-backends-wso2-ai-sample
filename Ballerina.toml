@@ -1,0 +1,4 @@
+[package]
+org = "lahirugamage"
+name = "ballerina_backends_wso2_ai_sample"
+version = "1.0.0"
